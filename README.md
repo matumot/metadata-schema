@@ -1,4 +1,8 @@
-# metadata-schema
+# metadata-schema：メタデータ語彙 CSV からの JSON Schema 生成と YAML の確認
+
+メタデータの語彙を定義した CSV から JSON Schema を作り、YAML で書いた実験メタデータを確かめる Python ツールです。SPring-8 と立命館大学 SR センターの XAFS（X線吸収微細構造）データの例が入っています。
+
+*Python scripts that generate a JSON Schema from a metadata vocabulary (CSV) and validate experimental metadata in YAML, with XAFS examples from SPring-8 and the Ritsumeikan SR Center.*
 
 
 
